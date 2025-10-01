@@ -4,12 +4,8 @@ import { ContactSection } from "../components/ContactSection"
 import { Footer } from "../components/Footer"
 import { Header } from "../components/Header"
 import { HeroSection } from "../components/HeroSection"
-import { Navbar } from "../components/Navbar"
 import { ProjectSection } from "../components/ProjectSection"
 import { SkillsSection } from "../components/SkillsSection"
-import { StarBackground } from "../components/StrarBackground"
-import { ThemeToggle } from "../components/ThemeToggle"
-import Myluck from './Myluck'
 
 export const Home = () => {
     return (
@@ -21,27 +17,26 @@ export const Home = () => {
 
                 {/* background Effect */}
                 
-                {/* Navbar */}
+                
 
                 {/* Main Content */}
                
                     <main>
 
-                        <Myluck />
-                        {/* <Header />
+                        <Header />
                         <HeroSection />
                         <AboutSection />
                         <SkillsSection />
                         <ProjectSection />
-                        <ContactSection /> */}
+                        <ContactSection />
                         
                     </main>
 
-                    {/* <Captcha /> */}
+                    <Captcha />
                
                 
                 {/* footer */}
-            {/* <Footer /> */}
+            <Footer />
 
 
             </div>

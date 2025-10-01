@@ -15,9 +15,9 @@ export const HeroSection = () => {
                         A Full Stack MERN Developer specializing in building professional, responsive, and scalable web applications. With expertise in MongoDB, Express.js, React.js, and Node.js, create seamless user experiences backed by robust server-side logic. From designing intuitive frontends to developing secure APIs and integrating databases,  deliver end-to-end solutions tailored to client needs.
                     </p>
                     <div className="pt-4 opacity-0 animate-fade-in-delay-4">
-                        <Link to={'#projects'} className="cosmic-button">
+                        <a href={'#projects'} className="cosmic-button">
                             View My Work
-                        </Link>
+                        </a>
                        
                     </div>
                 </div>

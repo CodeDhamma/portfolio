@@ -62,7 +62,7 @@ console.log(errors);
                                     </a>
                                 </div>
                             </div>
-                            <div className='flex place-items-start space-x-4'>
+                            {/* <div className='flex place-items-start space-x-4'>
                                 <div className='p-3 rounded-full bg-primary/10 '>
                                     <PhoneIcon className='h-6 w-6 text-primary' />
                                 </div>
@@ -76,7 +76,7 @@ console.log(errors);
                                     </a>
                                 </div>
 
-                            </div>
+                            </div> */}
                             <div className='flex items-start space-x-4'>
                                 <div className='p-3 rounded-full bg-primary/10 '>
                                     <MapPin className='h-6 w-6 text-primary' />
@@ -94,19 +94,19 @@ console.log(errors);
                         <div className='pt-8'>
                             <h4 className='font-medium mb-4'>Get Social :</h4>
                             <div className='flex space-x-4 justify-center'>
-                                <a href="#" target='_blank'>
+                                <a href="https://linkedin.com/#" target='_blank'>
                                     <Linkedin/>
                                 </a>
-                                <a href="https://x.com/codedhamma" target='_blank'>
+                                <a href="https://x.com/#" target='_blank'>
                                     <Twitter />
                                 </a>
-                                <a href="https://facebook.com/codedhamma" target='_blank'>
+                                <a href="https://facebook.com/#" target='_blank'>
                                     <Facebook />
                                 </a>
                                 <a href="#" target='_blank'>
                                     <Twitch />
                                 </a>
-                                <a href="https://youtube.com/@codedhamma" target='_blank'>
+                                <a href="https://youtube.com/#" target='_blank'>
                                     <Youtube />
                                 </a>
 
