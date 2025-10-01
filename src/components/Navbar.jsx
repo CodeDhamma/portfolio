@@ -242,7 +242,7 @@ export const Navbar = () => {
       <div className="container flex items-center justify-between">
         {/* Logo */}
         <a href="#hero">
-          <img src="public/logo.png" alt="" width={250} height={110} />
+          <img src="/logo.png" alt="" width={250} height={110} />
         </a>
         {/* <a
           to="#hero"
